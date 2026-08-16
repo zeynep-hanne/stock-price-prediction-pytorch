@@ -1,0 +1,8 @@
+torch
+torchvision
+torchaudio
+yfinance
+pandas
+numpy
+matplotlib
+scikit-learn
